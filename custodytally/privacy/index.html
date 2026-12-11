@@ -59,7 +59,6 @@
       <li>Your parenting-time log, photos, expenses, and settings are stored <strong>only on your device</strong>, in an encrypted database. We do not receive them.</li>
       <li>Location is saved only if you tap “Save location” on a handoff, only while the app is in the foreground, and only on this device. The app does not track location in the background.</li>
       <li>Photos are chosen through your phone’s system picker and stay on this device.</li>
-      <li>Backups are encrypted files that stay under your control: on the phone and in Downloads › CustodyTally. A lost passphrase cannot be recovered by us.</li>
       <li>Purchases are handled by the Apple App Store or Google Play. We never see your payment card or billing address.</li>
       <li>CustodyTally is for adults (18+). We do not collect children’s data.</li>
     </ul>
@@ -72,7 +71,7 @@
     <p>This policy describes the iOS and Android apps. If these pages are hosted on GitHub Pages at teemopower.github.io, that hosting is covered in “This website” below.</p>
 
     <h3>Information we do not collect</h3>
-    <p>We do not run our own servers for the app. We do not create accounts, and we do not ask you to sign in. We do not receive your parenting-time records, notes, photos, expenses, location stamps, or backup files. CustodyTally does not include analytics or crash-reporting SDKs. The free Android app includes the Google Mobile Ads (AdMob) SDK, which shows banner ads and is described in “Advertising” below. It does not receive your custody records.</p>
+    <p>We do not run our own servers for the app. We do not create accounts, and we do not ask you to sign in. We do not receive your parenting-time records, notes, photos, expenses, location stamps, CustodyTally does not include analytics or crash-reporting SDKs. The free Android app includes the Google Mobile Ads (AdMob) SDK, which shows banner ads and is described in “Advertising” below. It does not receive your custody records.</p>
     <p>Because we do not transmit your app data off the device, Google Play’s “encrypted in transit” question does not apply to a developer-held copy of your log — we do not hold one. Purchases, when you make them, are handled by Apple or Google over their own secure connections.</p>
 
     <h3>Information stored on your device</h3>
@@ -98,16 +97,16 @@
     <p>When you attach a photo to a note, CustodyTally uses the system photo picker. You choose the image. The app does not need broad access to your photo library. The photo is stored in the encrypted database on this device. It leaves the device only if you export or share a file yourself.</p>
 
     <h3>Device backups</h3>
-    <p>On Android, CustodyTally turns off Auto Backup (<code>android:allowBackup="false"</code>) and excludes the database from cloud backup and device transfer. A Google device backup does not include your log.</p>
+    <p>On Android, CustodyTally turns off Auto Backup (<code>android:allowBackup="false"</code>) and excludes all app data from cloud backup and device transfer. A Google device backup does not include your log.</p>
     <p>On iOS, the database file is marked so it is excluded from iCloud device backup.</p>
-    <p>The supported way to copy your log is the app’s own encrypted backup file (the <code>CTBK</code> format: a passphrase you choose, scrypt, and AES-256-GCM). When you turn on backups, the app saves one when you ask and, if you leave automatic backups on, about once a day: in the app’s private storage and in the phone’s <code>Downloads/CustodyTally</code> folder, keeping the newest five. To make automatic backups possible, your backup passphrase is kept on the phone in the system’s secure storage (Android Keystore or the iOS Keychain); it never leaves the device. A file in Downloads can be read by you and by apps you allow to access your files, but it is encrypted and can’t be opened without the passphrase. You decide where any other copy goes, for example a cloud drive or an email, through the system share sheet. We do not receive the file. If you lose the passphrase, we cannot recover the backup. There is no escrow.</p>
+    <p>CustodyTally does not currently offer a backup or export of the whole log. Reports you export with Pro are files you choose where to send, through the system share sheet.</p>
 
     <h3>Purchases</h3>
     <p>The optional one-time Pro unlock is processed by Apple’s StoreKit on iOS, or Google Play Billing on Android. The store shares with the app only whether that product is owned. We never see your payment method, billing address, or government ID. Your payment information is governed by <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a> or the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
     <p>We do not operate a billing server and we do not send purchase tokens or receipts to a backend of ours.</p>
 
     <h3 id="advertising">Advertising (Google AdMob, Android)</h3>
-    <p>The free Android app shows ads served by Google AdMob through the Google Mobile Ads SDK. There is one adaptive banner, shown only on the main timeline and log screens. There are no ads on the PIN or lock screen, the export screen, the backup and restore screens, or the paywall, and there are no full-screen (interstitial) or rewarded ads. <strong>Pro</strong>, the optional one-time purchase, removes all ads immediately, including after you restore your purchase. While Pro is active, the app makes no ad requests.</p>
+    <p>The free Android app shows ads served by Google AdMob through the Google Mobile Ads SDK. There is one adaptive banner, shown only on the main timeline and log screens. There are no ads on the PIN or lock screen, the export screen, or the paywall, and there are no full-screen (interstitial) or rewarded ads. <strong>Pro</strong>, the optional one-time purchase, removes all ads immediately, including after you restore your purchase. While Pro is active, the app makes no ad requests.</p>
     <p>To show, limit, and measure ads and to prevent fraud, the Google Mobile Ads SDK may collect and share with Google:</p>
     <ul>
       <li>your device’s advertising ID;</li>
@@ -115,7 +114,7 @@
       <li>device and app information, such as device model, operating system version, app version, and language;</li>
       <li>ad interaction and diagnostic information, such as whether an ad was shown or tapped, and crash data.</li>
     </ul>
-    <p>The SDK does not receive your parenting-time entries, notes, photos, expenses, location stamps, PIN, or backup files. These stay in the encrypted database on your device.</p>
+    <p>The SDK does not receive your parenting-time entries, notes, photos, expenses, location stamps, PIN,. These stay in the encrypted database on your device.</p>
     <p>By default, the app requests <strong>non-personalized ads</strong>. Google’s use of information from apps that use its services is described at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> and in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
     <p><strong>Consent and privacy options.</strong> Before ads load, the app uses Google’s User Messaging Platform (UMP) to check whether a consent message is required in your region and to show it where it is. Where privacy options are required, a privacy options entry in the app’s Settings lets you review or change your choice at any time.</p>
     <p><strong>Your advertising ID.</strong> On Android, you can delete or reset your advertising ID in your phone’s settings, usually under Settings &gt; Google &gt; All services &gt; Ads (on some phones, Settings &gt; Privacy &gt; Ads). The same screen lets you opt out of ads personalization.</p>
@@ -129,7 +128,7 @@
     <p>CustodyTally is intended for adults 18 and over. It is not directed to children, and it is not a children’s app. We do not knowingly collect personal information from children. A parent or guardian may store a child’s first name or nickname and parenting-time records on their own device; that information stays on the device and is not sent to us.</p>
 
     <h3>Selling and sharing</h3>
-    <p>We do not sell your personal information. We do not share on-device log data with advertisers or analytics companies, because we do not receive that data. Apart from your custody records, the free Android app’s Google AdMob SDK shares the advertising and device information described in “Advertising” with Google. Otherwise, the only information that leaves your device in ordinary use is what Apple or Google handle for a purchase or restore you initiate, or that the store requires to check entitlement, and anything you choose to send through the system share sheet, a backup file you save, or email.</p>
+    <p>We do not sell your personal information. We do not share on-device log data with advertisers or analytics companies, because we do not receive that data. Apart from your custody records, the free Android app’s Google AdMob SDK shares the advertising and device information described in “Advertising” with Google. Otherwise, the only information that leaves your device in ordinary use is what Apple or Google handle for a purchase or restore you initiate, or that the store requires to check entitlement, and anything you choose to send through the system share sheet or email.</p>
 
     <h3>Changes</h3>
     <p>If this policy changes, we will post the new version here and update the effective date.</p>

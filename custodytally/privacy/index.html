@@ -50,7 +50,7 @@
     <ul>
       <li>CustodyTally has <strong>no account, no servers of ours, no ads and no analytics or crash-reporting SDKs</strong>.</li>
       <li>Your parenting-time log, notes, photos, expenses and settings are stored <strong>on your device</strong>, in an encrypted database. We do not receive them.</li>
-      <li>If you turn on the optional <strong>safe copy</strong> (Pro), an encrypted copy of your log is saved to a hidden app folder in <strong>your own Google Drive</strong>. It goes from your phone to Google, not to us.</li>
+      <li>If you turn on the optional <strong>safe copy</strong> (Pro), an encrypted copy of your log is saved in <strong>your own cloud</strong>: CustodyTally’s private iCloud space on iPhone, or a hidden app folder in your Google Drive on Android. It goes from your phone to Apple or Google, not to us.</li>
       <li>Exchange reminders are scheduled on your phone. Nothing is sent to a server to send them.</li>
       <li>Location is saved only if you tap “Add where you are now” on an exchange, only while the app is open, and only on this device.</li>
       <li>Purchases are handled by Google Play or the Apple App Store. We never see your payment card.</li>
@@ -77,7 +77,10 @@
     </table>
     <p>Uninstalling the app, or clearing its storage, deletes this local data. Android Auto Backup is turned off for the app and its data is excluded from device transfer; on iOS the database is excluded from iCloud device backup. The only cloud copy is the optional safe copy described next.</p>
 
-    <h3>Google Drive safe copy (optional, Pro)</h3>
+    <h3>iCloud safe copy on iPhone (optional, Pro)</h3>
+    <p>On iPhone, the safe copy uses <strong>your own iCloud</strong> (the Apple ID signed in on the phone). There is no sign-in screen. The app writes two files to CustodyTally’s private iCloud container, which only CustodyTally can open and which doesn’t appear in the Files app: your whole log and its photos, encrypted on your phone with a random key, and that key, so a new iPhone signed in to the same Apple ID can restore it. Apple stores them under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>; they go directly from your phone to Apple and never to us. Anyone who can sign in to your Apple ID could restore it, so keep your Apple ID secure. To delete it, tap “Turn off” on the safe copy card, then on the iPhone open Settings › your name › iCloud › Manage Account Storage (or Storage), choose CustodyTally and delete its data.</p>
+
+    <h3>Google Drive safe copy on Android (optional, Pro)</h3>
     <p>If you turn on the safe copy, you sign in with Google (Google Sign-In) and allow CustodyTally to use its own <strong>hidden app data folder</strong> in your Google Drive (the <code>drive.appdata</code> permission). The app cannot see or change any of your other Drive files, and the folder does not show up in your Drive’s file list.</p>
     <ul>
       <li><strong>What is saved:</strong> one file containing your whole log and its photos, encrypted on your phone with a random key, plus that key in a second file in the same hidden folder, so you can restore on a new phone with just your Google account.</li>
@@ -109,14 +112,15 @@
     <p>If you write to us, we receive what you include (for example your email address and a description of a problem) and use it only to reply.</p>
 
     <h3>Children</h3>
-    <p>CustodyTally is intended for adults 18 and over and is not directed to children. We do not knowingly collect personal information from children. A parent may store a child’s first name or nickname and parenting-time records on their own device (and, if they choose, in their own Google Drive); we do not receive it.</p>
+    <p>CustodyTally is intended for adults 18 and over and is not directed to children. We do not knowingly collect personal information from children. A parent may store a child’s first name or nickname and parenting-time records on their own device (and, if they choose, in their own iCloud or Google Drive); we do not receive it.</p>
 
     <h3>Selling and sharing</h3>
-    <p>We do not sell or share your personal information, and we do not receive your log. Information leaves your device only for a purchase or restore you start with Google or Apple, a safe copy you turn on in your own Google Drive, or a file you choose to share.</p>
+    <p>We do not sell or share your personal information, and we do not receive your log. Information leaves your device only for a purchase or restore you start with Google or Apple, a safe copy you turn on in your own iCloud or Google Drive, or a file you choose to share.</p>
 
     <h3 id="delete-your-data">Deleting your data</h3>
     <p><strong>On your phone:</strong> uninstall CustodyTally, or clear its storage in your phone’s settings. This deletes your log, photos and settings from the device.</p>
-    <p><strong>Your Google Drive safe copy:</strong> in the app, tap “Turn off” on the safe copy card. Then open <a href="https://drive.google.com/drive/settings">Google Drive settings</a> on the web, choose <strong>Manage apps</strong>, find CustodyTally, and choose <strong>Delete hidden app data</strong>. You can also remove the app’s access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+    <p><strong>Your iCloud safe copy (iPhone):</strong> tap “Turn off” on the safe copy card, then open Settings › your name › iCloud › Manage Account Storage, choose CustodyTally and delete its data.</p>
+    <p><strong>Your Google Drive safe copy (Android):</strong> in the app, tap “Turn off” on the safe copy card. Then open <a href="https://drive.google.com/drive/settings">Google Drive settings</a> on the web, choose <strong>Manage apps</strong>, find CustodyTally, and choose <strong>Delete hidden app data</strong>. You can also remove the app’s access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
     <p>We hold no copy of your data, so there is nothing for us to delete. If you need help, email us.</p>
 
     <h3>Changes</h3>

@@ -4,22 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CustodyTally – Support</title>
-<meta name="description" content="Support and contact for CustodyTally, a private on-device custody tracker from Adaptation Apps.">
+<meta name="description" content="Help and contact for CustodyTally, a private custody tracker and parenting-time log.">
 <style>
-  :root { --bg:#FAF7F2; --card:#FFFFFF; --text:#1B2433; --muted:#555D6B; --teal:#1D6F66; --line:#E6DFD4; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#12161D; --card:#1A2029; --text:#EEF1F5; --muted:#A9B2BF; --teal:#62CBBC; --line:#2C3431; } }
+  :root { --bg:#F7F5F0; --card:#FFFFFF; --text:#14213D; --muted:#5B6478; --link:#1D4ED8; --line:#E7E2D8; --accent:#EA7A4B; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0E1424; --card:#161E31; --text:#EEF1F7; --muted:#A7B0C2; --link:#7FA6F8; --line:#27304A; --accent:#F08C61; } }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
   header { display:flex; align-items:center; gap:14px; margin-bottom: 28px; }
-  .mark { width:52px; height:52px; border-radius:16px; background:linear-gradient(135deg,#25395E,#17233A); display:grid; place-items:center; flex-shrink:0; overflow:hidden; }
+  .mark { width:52px; height:52px; border-radius:16px; background:#14213D; display:grid; place-items:center; flex-shrink:0; overflow:hidden; }
   h1 { font-size: 30px; line-height:1.2; margin:0; letter-spacing:-0.5px; }
   .sub { color:var(--muted); margin:2px 0 0; font-size:14px; }
   section { background:var(--card); border:1px solid var(--line); border-radius:22px; padding: 26px 26px 14px; margin: 0 0 18px; }
   h2 { font-size: 20px; margin: 0 0 10px; letter-spacing:-0.3px; }
   h3 { font-size: 16px; margin: 20px 0 4px; }
-  p, li { color: var(--text); }
-  a { color: var(--teal); }
+  a { color: var(--link); }
+  table { width:100%; border-collapse: collapse; font-size: 15px; margin: 8px 0 16px; }
+  th, td { text-align:left; vertical-align: top; padding: 8px 6px; border-top: 1px solid var(--line); }
+  th { color: var(--muted); font-size: 13px; font-weight: 600; }
   .muted { color: var(--muted); font-size: 14px; }
   .nav { margin: 0 0 18px; }
   .nav a { margin-right: 16px; }
@@ -30,50 +32,51 @@
   <header>
     <div class="mark" aria-hidden="true">
       <svg width="36" height="36" viewBox="0 0 1024 1024" focusable="false">
-        <rect x="200" y="280" width="90" height="420" rx="45" fill="#3FB3A3"/>
-        <rect x="360" y="280" width="90" height="420" rx="45" fill="#3FB3A3"/>
-        <rect x="520" y="280" width="90" height="420" rx="45" fill="#F2B84B"/>
-        <rect x="680" y="280" width="90" height="420" rx="45" fill="#F2B84B"/>
-        <line x1="190" y1="650" x2="830" y2="390" stroke="#F6F1E8" stroke-width="70" stroke-linecap="round"/>
+        <rect x="200" y="280" width="90" height="420" rx="45" fill="#3B82F6"/>
+        <rect x="360" y="280" width="90" height="420" rx="45" fill="#3B82F6"/>
+        <rect x="520" y="280" width="90" height="420" rx="45" fill="#EF8354"/>
+        <rect x="680" y="280" width="90" height="420" rx="45" fill="#EF8354"/>
+        <line x1="190" y1="650" x2="830" y2="390" stroke="#FFFFFF" stroke-width="70" stroke-linecap="round"/>
       </svg>
     </div>
     <div>
       <h1>CustodyTally</h1>
-      <p class="sub">Support · Updated December 3, 2026</p>
+      <p class="sub">Support · Updated December 11, 2026</p>
     </div>
   </header>
   <p class="nav"><a href="../privacy/">Privacy Policy</a> <a href="../terms/">Terms of Use</a></p>
-
   <section>
     <h2>Contact</h2>
-    <p>CustodyTally is a private parenting-time log from Adaptation Apps. It has no account and no servers, so your records stay on your device.</p>
-    <p>Questions, restore problems, or bug reports: email <a href="mailto:hangrygrogu@gmail.com?subject=CustodyTally%20support">hangrygrogu@gmail.com</a>. We usually reply within two business days. Please don’t send your log, PIN.</p>
+    <p>CustodyTally is a private custody tracker and parenting-time log from Adaptation Apps. There is no account, and your log is kept on your phone.</p>
+    <p>Questions, restore problems or bug reports: email <a href="mailto:hangrygrogu@gmail.com?subject=CustodyTally%20support">hangrygrogu@gmail.com</a>. We usually reply within two business days. Please don’t send us your log or your PIN.</p>
     <p>Adaptation Apps · Jim Kim · Sammamish, Washington, USA</p>
   </section>
-
   <section>
     <h2>Common questions</h2>
-
+    <h3>How do I move my log to a new phone?</h3>
+    <p>Turn on the <strong>safe copy</strong> (a Pro feature): open Settings (the gear on the Today screen), find <strong>Keep a safe copy in Google Drive</strong>, and sign in with Google. The app saves an encrypted copy of your log to a hidden CustodyTally folder in your own Google Drive a couple of minutes after each change.</p>
+    <p>On the new phone, install CustodyTally, tap <strong>Restore my log</strong> on the welcome screen, and sign in with the same Google account. The app shows you what it found before anything changes.</p>
+    <p>Without the safe copy, your log lives only on this phone. Uninstalling the app, resetting the phone or losing it deletes the log.</p>
     <h3>How do I restore my Pro purchase?</h3>
-    <p>Open Settings (the sliders icon at the top right) &gt; CustodyTally Pro, then tap <strong>Restore purchase</strong>. Use the same store account that bought Pro.</p>
-
-    <h3>Can I move my log to a new phone?</h3>
-    <p>Not yet. Your log is stored only on this phone, and there is no cloud copy. Uninstalling the app, resetting the phone, or losing it deletes the log. A way to move your log between phones is planned for a later update.</p>
-
+    <p>Open Settings &gt; <strong>CustodyTally Pro</strong>, then tap <strong>Restore purchase</strong>. Use the same store account that bought Pro.</p>
+    <h3>How do I make a report for my lawyer?</h3>
+    <p>Go to the <strong>Reports</strong> tab, pick the dates and what to include, then tap <strong>Preview</strong> to see it or <strong>Create &amp; share</strong> to send the PDF. Pro also makes an Excel file of every entry. Free users can preview the report.</p>
+    <h3>How can someone check a report wasn’t changed?</h3>
+    <p>In Settings, tap <strong>Check a report is genuine</strong> and pick the PDF. The app tells you whether any text in the report, or any entry in the record, was changed after the report was made. This check is free.</p>
+    <h3>Can I fix a mistake?</h3>
+    <p>Yes. Open the day in the Calendar, tap the entry, and choose <strong>Add a correction</strong> or <strong>Remove from log</strong>. Saved entries are locked, so the report keeps the original and lists the correction, which keeps your record honest.</p>
+    <h3>How do exchange reminders work?</h3>
+    <p>If <strong>Exchange check-ins</strong> is on, your phone reminds you about two hours before each exchange and asks how it went about 30 minutes after. Turn them off in Settings at any time. In discreet mode the reminders just say “Daybook”.</p>
     <h3>I forgot my PIN. Can you reset it?</h3>
-    <p>No. The log is encrypted on the device, and we hold no copy, so we can’t reset a PIN. If you forget it, the only way back in is to reinstall, which starts a new, empty log.</p>
-
+    <p>No. The log is encrypted on your phone and we hold no copy, so we can’t reset a PIN. If you forget it and you have a safe copy, reinstall the app and use <strong>Restore my log</strong>. Without a safe copy, reinstalling starts a new, empty log.</p>
     <h3>What does discreet mode do?</h3>
-    <p>Discreet mode is optional and off by default. When you turn it on in Settings, the app switches to a plain notebook icon (iOS shows its usual notice when the icon changes), and reminders and the widget stay generic. The home-screen name stays Tally, short for CustodyTally.</p>
-
-    <h3>Do you collect my data?</h3>
-    <p>Your custody records, no. CustodyTally has no account, no first-party servers, and no analytics. Your log stays in an encrypted database on your device, and we do not receive it. On Android, the free app shows a Google AdMob banner on the main timeline and log screens, and Google may use your device’s advertising ID for those ads; Pro removes all ads. See the <a href="../privacy/">Privacy Policy</a>.</p>
-
+    <p>Discreet mode is optional and off by default. On Android, the app’s icon and name change to <strong>Daybook</strong>, and reminders and the home-screen widget stay generic. On iPhone, the app switches to a plain notebook icon and the home-screen name stays Tally.</p>
+    <h3>Do you see my data?</h3>
+    <p>No. CustodyTally has no account, no servers of ours, no ads and no analytics. Your log stays in an encrypted database on your phone. If you turn on the safe copy, the encrypted copy goes to your own Google Drive, not to us. See the <a href="../privacy/">Privacy Policy</a>.</p>
     <h3>Is a report legal advice?</h3>
-    <p>No. Reports are tamper-evident records you keep. CustodyTally does not give legal advice and is not court-approved. See the <a href="../terms/">Terms of Use</a>.</p>
-
+    <p>No. Reports are records you keep, and the app can show whether one was changed. CustodyTally does not give legal advice and is not court-approved. See the <a href="../terms/">Terms of Use</a>.</p>
     <h3>How do I get a refund?</h3>
-    <p>Apple handles App Store refunds at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    <p>Google Play refunds: <a href="https://support.google.com/googleplay/answer/2479637">support.google.com/googleplay/answer/2479637</a>. App Store refunds: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
   </section>
 
   <p><a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Use</a></p>

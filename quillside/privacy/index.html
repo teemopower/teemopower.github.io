@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quillside – Privacy Policy</title>
+<style>
+  :root { --bg:#F6F5F1; --card:#fff; --text:#1C1D21; --muted:#5E616A; --terra:#3A4FD8; --sage:#3A4FD8; --line:#E5E2DA; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121316; --card:#1B1C20; --text:#ECECEF; --muted:#A3A6AE; --terra:#8291FF; --sage:#8291FF; --line:#2C2E34; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom: 28px; }
+  .mark { width:52px; height:52px; border-radius:16px; background:#3A4FD8; display:grid; place-items:center; flex-shrink:0; }
+  h1 { font-size: 30px; line-height:1.2; margin:0; letter-spacing:-0.5px; }
+  .sub { color:var(--muted); margin:2px 0 0; font-size:14px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:22px; padding: 26px 26px 14px; margin: 0 0 18px; }
+  h2 { font-size: 20px; margin: 0 0 10px; letter-spacing:-0.3px; }
+  h3 { font-size: 16px; margin: 20px 0 4px; }
+  p, li { color: var(--text); }
+  ul { padding-left: 20px; }
+  
+  a { color: var(--terra); }
+  .muted { color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="mark" aria-hidden="true">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+    </div>
+    <div>
+      <h1>Quillside</h1>
+      <p class="sub">Privacy Policy · Effective December 24, 2026</p>
+    </div>
+  </header>
+  <section>
+    <h2>The short version</h2>
+    <ul>
+      <li>Quillside has <strong>no account, no servers of its own, no ads and no analytics or tracking</strong>.</li>
+      <li>Your notes are stored <strong>in your browser on your computer</strong>. If you turn on Pro sync, they are also stored <strong>in your own Google Drive</strong>. We never receive them.</li>
+      <li>Payments for Quillside Pro are handled by ExtensionPay and Stripe. We don't see your card details.</li>
+    </ul>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <h3>Who we are</h3>
+    <p>Quillside is a Chrome extension published by Adaptation Apps ("we", "us"). Contact: <a href="mailto:support@adaptappsai.com">support@adaptappsai.com</a>.</p>
+
+    <h3>Your notes</h3>
+    <p>Notes, folders, checklists, clipped screenshots, page links, reminders and settings are saved with Chrome's extension storage on your computer. They are not sent to us or to any third party.</p>
+
+    <h3>Page notes, highlights and clips</h3>
+    <p>When you save highlighted text or clip a page, Quillside stores the selected text, the page's title and address, and (for clips) a screenshot of the visible part of the page, inside the note you create. If you turn on <em>page notes</em>, Quillside asks Chrome for permission to read the address of the tab you're viewing, only to show which of your notes belong to that page. Page addresses are compared on your computer and are never sent anywhere.</p>
+
+    <h3>Google Drive sync, Google Docs and backups (Pro, optional)</h3>
+    <p>If you turn on sync, you sign in with Google and allow Quillside to use two limited Google Drive permissions:</p>
+    <ul>
+      <li><strong>Application data folder</strong> (drive.appdata): a hidden folder in your own Drive that only Quillside can see, where your notes are stored so they sync between your computers.</li>
+      <li><strong>Files created by Quillside</strong> (drive.file): used only to create the Google Docs you ask for and the weekly "Quillside backups" files. Quillside cannot see or change any other file in your Drive.</li>
+    </ul>
+    <p>Data moves directly between your browser and Google. We don't run a server and never receive your notes or your Google account details. You can turn sync off in Settings at any time, and remove Quillside's access in your Google Account's security settings. Quillside's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h3>Locked notes</h3>
+    <p>Locked notes are encrypted on your computer with a password only you know (PBKDF2 and AES-256-GCM). The password is never stored or sent anywhere. If you forget it, locked notes can't be recovered.</p>
+
+    <h3>Purchases</h3>
+    <p>Quillside Pro is a one-time purchase processed by ExtensionPay and Stripe. To confirm your purchase, ExtensionPay stores the email address you use at checkout and whether you have paid. Quillside does not send ExtensionPay any of your notes. Payment details are governed by Stripe's privacy policy.</p>
+
+    <h3>Reminders</h3>
+    <p>Reminders are scheduled on your computer with Chrome's alarm and notification features.</p>
+
+    <h3>Children</h3>
+    <p>Quillside is not directed to children under 13 (or the minimum age in your country).</p>
+
+    <h3>Deleting your data</h3>
+    <p>Delete notes in the app, or remove the extension to delete everything Quillside stored in your browser. If you used sync, turning it off and removing Quillside's access in your Google Account stops further syncing; the hidden app folder is deleted by Google when you remove the app's access to your Drive data. Weekly backups are ordinary files in your Drive that you can delete yourself.</p>
+
+    <h3>Changes</h3>
+    <p>If this policy changes, we'll update this page and its effective date.</p>
+  </section>
+  <p class="muted">© 2026 Adaptation Apps</p>
+</main>
+</body>
+</html>
